@@ -1,0 +1,179 @@
+.header img {
+    width: 100%;
+}
+
+* {
+    padding: 0;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: #fff;
+    outline: none;
+    font-size: 14px;
+    font-weight: bolder;
+    height: 100%;
+}
+
+.nav-item:hover {
+    background-color: #063a56;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav {
+    background-color: #346AA5;
+    height: 40px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.mySlides {
+    display: none;
+}
+
+img {
+    vertical-align: middle;
+}
+
+/* --- Slideshow container --- */
+.slideshow-container {
+    position: relative;
+    margin: auto;
+}
+
+/* --- Next & previous buttons --- */
+.prev,
+.next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+}
+
+/* --- Nội dung chính --- */
+.noidung {
+    background-color: #ffffff;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.noidung h3 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* --- Tin chính --- */
+.tin-chinh img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.tin-chinh h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.tin-chinh p {
+    font-size: 14px;
+    color: #555;
+    text-align: justify;
+}
+
+/* --- Tin phụ --- */
+.tin-phu {
+    margin-top: 20px;
+}
+
+.tin-phu img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.tin-phu h5 {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.tin-phu p {
+    font-size: 13px;
+    color: #555;
+    text-align: justify;
+}
+
+/* --- Multimedia --- */
+.mediamenu {
+    display: flex;
+    padding-bottom: 20px;
+}
+
+.mediamenu h3 {
+    color: #fff;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.mediamenu h3:hover {
+    color: yellow;
+}
+
+.media {
+    background-color: #003E65;
+    padding: 20px 0;
+    color: #fff;
+}
+
+.media .trai {
+    padding: 0 20px;
+}
+
+.noidung img {
+    transition: all 0.3s ease;
+}
+
+.noidung img:hover {
+    transform: scale(1.05);
+}
+
+.media img {
+    transition: all 0.3s ease;
+}
+
+.media img:hover {
+    transform: scale(1.05);
+}
+
+/* footer */
+footer {
+    background-color: #003E65;
+    color: #fff;
+}
